@@ -1,0 +1,19 @@
+{
+  "errors": [
+    {
+      "status": "404",
+      "code": "ACV-404",
+      "title": "Identifier or bank_code not Found"
+    },
+    {
+      "status": "404",
+      "code": "ACV-404",
+      "title": "Relationship between identifier or bank_code and cuit_applicant not found"
+    },
+    {
+      "status": "404",
+      "code": "ACV-404",
+      "title": "Owner not found"
+    }
+  ]
+}

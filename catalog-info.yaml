@@ -1,0 +1,27 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: api-card-delivery-v1
+  description: "consulta de tarjetas "
+  annotations:
+    gitlab.com/project-id: "77479178"
+  tags:
+    - node
+    - nodejs
+    - nest
+    - nestjs
+    - api
+    - proxy
+    - api-proxy
+    - api-program
+    - be
+    - backend
+  links:
+    - url: https://prod-idp.arq.prismamp.com:443/create/tasks/afcb0d23-2434-40c1-abcb-b725c0b437ab
+      title: Creation Logs
+      icon: dashboard
+spec:
+  type: service
+  lifecycle: development
+  owner: GS.IDP.Verticals.issuing-apip
+  system: GS.IDP.Verticals.issuing-apip

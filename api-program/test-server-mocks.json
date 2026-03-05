@@ -1,0 +1,23 @@
+[
+   {
+      "response_status": "200",
+      "header_response": {
+         "content_type": "application/json"
+      },
+      "path": "/v1/v1/card_delivery/echo/message",
+      "method": "GET",
+      "test_id": "api-card-delivery-v1_echo-200",
+      "api_name": "api-card-delivery-v1",
+      "api_version": "v1",
+      "header_parameters": {},
+      "query_parameters": {},
+      "payload_request": {
+         "value": "message"
+      },
+      "payload_response": {
+         "message": "message",
+         "date": "2019-08-24T14:15:22Z",
+         "response_time": 0
+      }
+   }
+]

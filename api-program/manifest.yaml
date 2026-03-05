@@ -1,0 +1,42 @@
+has_homologation: false
+paths:
+  context: /v1/v1/card_delivery
+  openapi: /v1/v1/card_delivery/docs-json
+  health: /v1/v1/card_delivery/health
+  info: /v1/v1/card_delivery/info
+portal:
+  name: api_card_delivery_v1
+  displayName: consulta de tarjetas
+  description: consulta de tarjetas
+  versionNumber: v1
+  versionDescription: version 1
+  status: ACTIVE
+  access: public
+  mostSearched: false
+  version: 1
+  latest: true
+  versionStatus: ACTIVE
+  visibility: All
+  availableFor:
+    - Banco PPI
+  brands:
+    - Tarjetas
+  categories:
+    - Servicios
+  restricted: false
+  securityLevel:
+    - OAuth2.2legged
+  tags:
+    - tarjetas
+  vertical:
+    identifier: vertical_issuing
+  type: open
+  requireHomologation: "false"
+  repositoryId: 77479178
+monetization:
+  plan_id: 1000
+  model: FIJO
+  status_code: 200, 201, 203, 204
+mock_relations:
+  /v1/v1/card_delivery/echo/message: /v1/core/v1/card_delivery/echo/message
+  /v1/v1/card_delivery/details: /v1/core/v1/card_delivery/details

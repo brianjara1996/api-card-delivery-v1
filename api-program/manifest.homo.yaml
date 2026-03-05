@@ -1,0 +1,11 @@
+iac_tf_repo_id: "41457430"
+deploy:
+  integration:
+    type: VPC_LINK
+    resources:
+      api_gateway:
+        id: REPLACE_ME_AFTER_FIRST_DEPLOY_HOMO
+      vpc_link:
+        id: null
+        tags:
+          service: api-program-issuing
