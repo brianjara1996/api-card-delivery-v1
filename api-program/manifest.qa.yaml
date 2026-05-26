@@ -1,10 +1,10 @@
-iac_tf_repo_id: "41457427"
+iac_tf_repo_id: '41457427'
 deploy:
   integration:
     type: VPC_LINK
     resources:
       api_gateway:
-        id: REPLACE_ME_AFTER_FIRST_DEPLOY_QA
+        id: ac7br9fmgb
       vpc_link:
         id: qkps3k
         tags:

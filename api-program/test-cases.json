@@ -3,10 +3,10 @@
    "examples": [
       {
          "number": 1,
-         "title": "GET /v1/v1/card_delivery/echo",
+         "title": "GET /v1/card_delivery/echo",
          "rows": [
             {
-               "group": "Caso OK 200 /v1/v1/card_delivery/echo/{value}",
+               "group": "Caso OK 200 /v1/card_delivery/echo/{value}",
                "params": {
                   "message": "message"
                }

@@ -4,7 +4,7 @@
       "header_response": {
          "content_type": "application/json"
       },
-      "path": "/v1/v1/card_delivery/echo/message",
+      "path": "/v1/card_delivery/echo/message",
       "method": "GET",
       "test_id": "api-card-delivery-v1_echo-200",
       "api_name": "api-card-delivery-v1",

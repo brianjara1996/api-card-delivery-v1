@@ -1,9 +1,9 @@
-has_homologation: false
+has_homologation: true
 paths:
-  context: /v1/v1/card_delivery
-  openapi: /v1/v1/card_delivery/docs-json
-  health: /v1/v1/card_delivery/health
-  info: /v1/v1/card_delivery/info
+  context: /v1/card_delivery
+  openapi: /v1/card_delivery/docs-json
+  health: /v1/card_delivery/health
+  info: /v1/card_delivery/info
 portal:
   name: api_card_delivery_v1
   displayName: consulta de tarjetas
@@ -31,12 +31,12 @@ portal:
   vertical:
     identifier: vertical_issuing
   type: open
-  requireHomologation: "false"
+  requireHomologation: 'optional'
   repositoryId: 77479178
 monetization:
   plan_id: 1000
   model: FIJO
   status_code: 200, 201, 203, 204
 mock_relations:
-  /v1/v1/card_delivery/echo/message: /v1/core/v1/card_delivery/echo/message
-  /v1/v1/card_delivery/details: /v1/core/v1/card_delivery/details
+  /v1/card_delivery/echo/message: /v1/core/card_delivery/echo/message
+  /v1/card_delivery/details: /v1/core/card_delivery/echo/message

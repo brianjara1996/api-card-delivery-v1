@@ -19,7 +19,10 @@ async function bootstrap() {
   const appConfig = app.get<ConfigService>(ConfigService)['internalConfig']['config'];
   const port = parseInt(appConfig.server.port, 10) || 8080;
 
-  app.setGlobalPrefix(`${appConfig.server.context}`);
+  const context = String(appConfig.server.context || '').replace(/^\/+|\/+$/g, '');
+  const swaggerPath = String(appConfig.swagger.path || '').replace(/^\/+|\/+$/g, '');
+
+  app.setGlobalPrefix(context);
 
   app.use([cookieParser(), compression(), helmet()]);
   app.useGlobalFilters(new ExceptionsFilter(appConfig));
@@ -51,12 +54,12 @@ async function bootstrap() {
         appConfig.project.author.url,
         appConfig.project.author.email,
       )
-      .addServer(`/${appConfig.server.context}`)
+      .addServer(`/${context}`)
       .build();
     const document = SwaggerModule.createDocument(app, config, {
       ignoreGlobalPrefix: true,
     });
-    SwaggerModule.setup(`${appConfig.server.context}/${appConfig.swagger.path}`, app, document);
+     SwaggerModule.setup(`${context}/${swaggerPath}`, app, document);
   }
 
   if (appConfig.server.corsEnabled) {
@@ -68,9 +71,9 @@ async function bootstrap() {
     });
   }
   await app.listen(port, async () => {
-    const serverUrl = `http://localhost:${port}/${appConfig.server.context}`;
+    const serverUrl = `http://localhost:${port}/${context}`;
     if (appConfig.swagger.enabled) {
-      console.log(`📚 Swagger is running on: ${serverUrl}/${appConfig.swagger.path}`);
+      console.log(`📚 Swagger is running on: ${serverUrl}/${swaggerPath}`);
     }
     console.log(`🚀 Application is running on: ${serverUrl}`);
   });

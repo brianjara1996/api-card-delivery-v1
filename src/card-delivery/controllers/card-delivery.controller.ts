@@ -8,13 +8,13 @@ import { CardDeliveryService } from '../services/card-delivery.service';
 import { CardDeliveryQueryDto } from '../dto/card-delivery.query.dto';
 import { CardDeliveryResponseType } from '../entities/CardDeliveryResponse_Type.entity';
 
+@ApiTags('CardDelivery')
 @Controller('card_delivery')
 @UseGuards(AccessValidationGuard)
 export class CardDeliveryController {
   constructor(private readonly service: CardDeliveryService) {}
 
-  @Get('/')
-  @ApiTags('card_delivery')
+  @Get()
   @ApiOperation({
     description: 'Returns card delivery information',
   })

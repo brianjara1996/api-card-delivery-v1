@@ -84,14 +84,10 @@ export default registerAs(
         url: process.env.ACCESS_VALIDATION_API_URL,
         healthPath: process.env.ACCESS_VALIDATION_API_URL_LIVENESS,
       },
-      rickAndMortyAPI: {
-        url: process.env.RICK_AND_MORTY_API_URL,
-        timeout: 3000,
-        healthPath: process.env.RICK_AND_MORTY_API_URL_LIVENESS,
-      },
       cardDeliveryMS: {
         url: process.env.CARD_DELIVERY_MS_BASE_URL,
         timeout: 3000,
+        healthPath: process.env.CARD_DELIVERY_MS_BASE_URL_LIVENESS,
       },
     },
   }),

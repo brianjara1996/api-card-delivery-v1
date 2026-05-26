@@ -16,15 +16,11 @@ import {
 import { HttpClientModule, HttpClientInterceptor } from '@tiimiit-nestjs-toolkit/http-client';
 
 import { UtilsModule } from './utils/utils.module';
-import { UsersModule } from './users/users.module';
-import { CharactersModule } from './characters/characters.module';
 
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
 
 import { config, environments, validationSchema } from './config';
 
-import { CardDeliveryModule } from './card-delivery.module';
+import { CardDeliveryModule } from './card-delivery/card-delivery.module';
 
 @Module({
   imports: [
@@ -42,13 +38,9 @@ import { CardDeliveryModule } from './card-delivery.module';
     ObservabilityModule,
     HttpClientModule,
     UtilsModule,
-    CharactersModule,
-    UsersModule,
     CardDeliveryModule,
   ],
-  controllers: [AppController],
   providers: [
-    AppService,
     FormatService,
     {
       provide: APP_INTERCEPTOR,
